@@ -18,7 +18,7 @@ importers:
         specifier: ^2.29.2
         version: 2.29.3(typescript@6.0.3)(vite@8.4.1(@types/node@26.1.0)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
       astro:
-        specifier: ^7.2.10
+        specifier: ^7.4.2
         version: 7.4.14(@types/node@26.1.0)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
       temporal-polyfill:
         specifier: ^1.0.4
